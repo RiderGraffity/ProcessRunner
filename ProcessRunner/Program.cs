@@ -13,7 +13,7 @@ namespace ProcessRunner
             while (true)
             {
                 Console.Clear();
-                Console.WriteLine("=== Меню ProcessRunner ===");
+                Console.WriteLine("=== Menu ProcessRunner ===");
                 Console.WriteLine("1) Copy the file");
                 Console.WriteLine("2) Encrypt the file");
                 Console.WriteLine("3) Decrypt the file");
